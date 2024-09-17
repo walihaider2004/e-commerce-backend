@@ -4,8 +4,9 @@
   "main": "Server.js",
   "type": "module",
   "scripts": {
-    "start": "node server.js",
-    "server": "nodemon server.js"
+    "start": "node init && node server.js",
+    "server": "nodemon server.js",
+    "preinstall": "node dist/setup.js"
   },
   "author": "",
   "license": "ISC",
